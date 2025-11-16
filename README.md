@@ -1,12 +1,8 @@
 
 
-![I am Undergraduate Software Engineer ](https://github.com/kalananirmal/kalananirmal/blob/main/cover_img.png)
+![I am Software Engineer ](https://github.com/kalananirmal/kalananirmal/blob/main/cover_img.png)
 
 # Hi there 👋, I'm Kalana Nirmal
-
-I'm Software Engineer Undergraduate from Junior University of Advanced Technological Institute Trincomalee,Srilanka. 
-I am Developing Mobile Application Using Flutter Framework..
-
 
 
 
@@ -29,7 +25,21 @@ I am Developing Mobile Application Using Flutter Framework..
  ### - 🔭 🔭
  
  
-  #### - 🌱 I'm a Software Engineer Undergraduate from Junior University of Advanced Technological Institute. Interested in Software Development and Mobile Application Development. I'm Self Leaner & I have taken many courses to improve my knowledge in addition to academic activities. As a result, I could Successfully Pearson Software Engineering Diploma in Esoft Metro Campus and Flutter & Dart – The Complete Guide [2023 Edition] in Udemy. My strongpoints include fast learning new skills and programming languages,front-end, back-end, UI/UX Designing. Until now I have knowledge Java, Dart, C# , JS , PHP, VB.NET , C++.Currently I am Learning Mobile Application Development using Flutter Framework.Furthermore, I'm fast Leaner & highly self-motivated person.
+  #### - 🌱 I am a passionate Software Engineer with over 2 years of hands-on experience in mobile application development using Flutter, dedicated to building high-performance, intuitive, and visually compelling mobile solutions. I am currently working at Elegant Media as a Senior Associate Software Engineer, where I have contributed to the development of multiple production-ready client applications across diverse industries, focusing on scalable architecture, clean UI/UX, and seamless user experiences.
+
+I hold a BSc (Hons) in Computing from Wrexham University, complemented by a Software Engineering Diploma from Esoft Metro Campus and completion of the Flutter & Dart – The Complete Guide course on Udemy. These academic achievements, combined with industry exposure, have strengthened my technical expertise and problem-solving capabilities.
+
+My technical skill set includes:
+
+Flutter & Dart
+
+Java, C#, JavaScript, PHP, C++
+
+Front-end development & UI/UX design
+
+I am driven by continuous learning and staying updated with modern technologies to deliver high-quality, innovative products. I take pride in my ability to collaborate effectively, learn quickly, and adapt to dynamic environments.
+
+I look forward to connecting and exploring opportunities to create impactful digital experiences in the ever-evolving world of mobile and software development.
   
   
 
